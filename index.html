@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <title>Legends of the Lost Seas</title>
+    <link rel="icon" href="data:," />
+    <!-- CrazyGames HTML5 SDK v3 (offizielle Einbindung laut docs.crazygames.com/sdk/intro).
+         Fehlt das Skript (z. B. offline), läuft das Spiel ohne SDK weiter. -->
+    <script src="https://sdk.crazygames.com/crazygames-sdk-v3.js"></script>
+    <link rel="stylesheet" href="./src/ui/styles.css" />
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="game-canvas"></canvas>
+      <div id="ui-root"></div>
+
+      <div id="loading-screen">
+        <div class="loading-inner">
+          <div class="logo">
+            <span class="logo-small">Legends of the</span>
+            <span class="logo-big">Lost Seas</span>
+          </div>
+          <div class="loading-bar"><div id="loading-fill"></div></div>
+          <div id="loading-text">Lade Welt ...</div>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+</html>
