@@ -24,15 +24,14 @@ npm run preview    # Build lokal testen
 
 Den **Inhalt** von `dist/` (nicht den Ordner selbst) als ZIP im CrazyGames Developer Portal hochladen.
 
-## Auf Fly.io veröffentlichen (zum Testen und Teilen)
+## Fly.io (Test-Hosting)
 
-```bash
-fly apps create lost-seas-benni   # nur beim ersten Mal; bei "name taken" anderen Namen wählen und in fly.toml eintragen
-fly deploy
-```
+Live: **https://legends-of-the-lost-seas.fly.dev**
 
-Danach läuft das Spiel unter `https://lost-seas-benni.fly.dev`. Fly baut das Projekt selbst (Dockerfile + nginx),
-lokal muss nichts installiert sein außer `flyctl`. Die Maschine stoppt automatisch, wenn niemand spielt.
+Jeder Push auf `main` wird automatisch über GitHub Actions deployed (`.github/workflows/fly-deploy.yml`).
+Voraussetzung: Repository-Secret `FLY_API_TOKEN` (Fly Deploy-Token der App).
+Manuell geht es weiterhin mit `fly deploy`. Fly baut das Projekt selbst (Dockerfile + nginx),
+die Maschine stoppt automatisch, wenn niemand spielt.
 
 ## Steuerung
 
